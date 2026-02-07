@@ -1,6 +1,6 @@
-# Fuzzy Name Matching Engine (.NET)
+# Fuzzy Name Matching (.NET)
 
-A configurable **Fuzzy Name Matching engine** built in **C# (.NET)** for comparing two names and producing a **confidence score (0–100)** using fuzzy logic principles.
+A configurable **Fuzzy Name Matching** built in **C# (.NET)** for comparing two names and producing a **confidence score (0–100)** using fuzzy logic principles.
 
 This engine is designed for **real-world identity matching**, where spelling variations, aliases, prefixes, suffixes, middle names, and partial matches must be handled gracefully.
 
@@ -17,11 +17,11 @@ This engine is designed for **real-world identity matching**, where spelling var
 
 ---
 
-Fuzzy Match Engine
-├── Name Normalizer
-├── Similarity Algorithms
-│   ├── Levenshtein
-│   └── Jaro–Winkler
-├── Penalty Rules
-├── Bonus Rules
-└── Score Aggregator & Logger
+## Fuzzy Match Engine
+- **Name Normalizer**
+- **Similarity Algorithms**
+  - Levenshtein
+  - Jaro–Winkler
+- **Penalty Rules**
+- **Bonus Rules**
+- **Score Aggregator & Logger**
